@@ -1,0 +1,10 @@
+name: raji- Pipeline
+ 
+on: push
+ 
+jobs:
+My-raji-job: 
+    runs-on: ubuntu-latest 
+    steps:
+- name: message
+          run: echo "CI Pipeline Running"
